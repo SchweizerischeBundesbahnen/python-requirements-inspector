@@ -58,7 +58,6 @@ jobs:
     with:
       config-file: release-please-config.json
       manifest-file: .release-please-manifest.json
-      include-v-in-tag: false
   build-and-publish:
     needs: [verify-with-tox, release-please]
     runs-on: ubuntu-latest
