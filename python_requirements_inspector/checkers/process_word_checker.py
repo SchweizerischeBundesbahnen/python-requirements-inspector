@@ -2,11 +2,15 @@
 Implementation of process word checker
 """
 
+from typing import TYPE_CHECKING
+
 from spacy.matcher import PhraseMatcher
 
 from python_requirements_inspector import constants
-from python_requirements_inspector.text_processor import TextProcessor
 from python_requirements_inspector.type_definitions import MatcherId
+
+if TYPE_CHECKING:
+    from python_requirements_inspector.text_processor import TextProcessor
 
 # initialize list of process words
 process_word_list_en: list[str] = []
