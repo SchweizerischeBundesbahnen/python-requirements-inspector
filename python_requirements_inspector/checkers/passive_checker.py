@@ -2,11 +2,15 @@
 Implementation of passive checker
 """
 
+from typing import TYPE_CHECKING
+
 from spacy.matcher import Matcher
 
 from python_requirements_inspector import constants
-from python_requirements_inspector.text_processor import TextProcessor
 from python_requirements_inspector.type_definitions import MatcherId
+
+if TYPE_CHECKING:
+    from python_requirements_inspector.text_processor import TextProcessor
 
 # rules pattern for passive in english
 passive_rule_en = [

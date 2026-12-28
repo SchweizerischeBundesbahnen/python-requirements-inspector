@@ -2,11 +2,15 @@
 Implementation of comparative checker
 """
 
+from typing import TYPE_CHECKING
+
 from spacy.matcher import Matcher
 
 from python_requirements_inspector import constants
-from python_requirements_inspector.text_processor import TextProcessor
 from python_requirements_inspector.type_definitions import MatcherId
+
+if TYPE_CHECKING:
+    from python_requirements_inspector.text_processor import TextProcessor
 
 # matcher rules
 comparative_rule_en = [[{"TAG": {"IN": ["JJR", "RBR"]}}]]

@@ -2,13 +2,17 @@
 Implementation of text processor
 """
 
+from typing import TYPE_CHECKING
+
 import spacy
 from spacy.lang.de import German
 from spacy.lang.en import English
-from spacy.tokens.doc import Doc
-from spacy.vocab import Vocab
 
 from python_requirements_inspector import constants
+
+if TYPE_CHECKING:
+    from spacy.tokens.doc import Doc
+    from spacy.vocab import Vocab
 
 
 class TextProcessor:
