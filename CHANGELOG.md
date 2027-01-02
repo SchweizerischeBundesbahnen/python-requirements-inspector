@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.0.1](https://github.com/SchweizerischeBundesbahnen/python-requirements-inspector/compare/5.0.0...5.0.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency coverage to v7.18.1 ([7cf9241](https://github.com/SchweizerischeBundesbahnen/python-requirements-inspector/commit/7cf9241e4cbf7616995a5a750fbb607a876a474a))
+
 ## [5.0.0](https://github.com/SchweizerischeBundesbahnen/python-requirements-inspector/compare/4.3.0...5.0.0) (2026-12-28)
 
 
